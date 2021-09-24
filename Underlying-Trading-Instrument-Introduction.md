@@ -1,20 +1,20 @@
 TL/DR;
 
-## Trading stocks, funds and ETF are bit different from leverage trading: 
+## Trading stocks, funds and ETF are bit different from leverage trading
 
 1. The entry level for leverage trading is much lower than trading stocks in terms of initial capital.
 1. Short selling is relatively easy in leverage trading compare to other vehicles.
 1. Nearly around the clock trading in leverage trading seems to be more trading opportunities.
 1. Most liquidity market in the world, means less human manipulation.
 
-## Some features in leverage trading:
+## Some features in leverage trading
 
 1. leverage trading is more risky than other as the risk also enlarged
 1. real-time/historical data are freely accessible using MT4/MT5
 1. A lot of technical analysis tools available in the market. (MT4/MT5/TradingView/talib)
 1. Leverage trading, especially Forex, CFD are decentralized. The volume indicated is only valid for the broker but not the underlying instrument.
 
-Terminologies:
+## Terminologies
 
 1. Account Currency: The currency of the trading account, or the currency you deposit into your trading account
 1. Trading Symbol/Instrument: The underlying trading asset. 
@@ -362,8 +362,8 @@ Examples:
 </table>
 
 ## SWAP
-A swap is interest paid or received for holding a position over rollover/end of day.
-https://www.globalprime.com/trading-conditions/swaps-financing/
+
+A swap is interest paid or received for holding a position over rollover/end of day. [global prime](https://www.globalprime.com/trading-conditions/swaps-financing/)
 
 Note points:
 The swap rates are different for long or short position of each symbol (instrument). 
