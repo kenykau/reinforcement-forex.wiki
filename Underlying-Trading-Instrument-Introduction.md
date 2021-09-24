@@ -360,3 +360,12 @@ Examples:
         </tr>
     </tbody>
 </table>
+
+## SWAP
+A swap is interest paid or received for holding a position over rollover/end of day.
+https://www.globalprime.com/trading-conditions/swaps-financing/
+
+Note points:
+The swap rates are different for long or short position of each symbol (instrument). 
+The SIGN of the swap rates. -ve sign means the amount will be deducted from your account, while the +ve sign means amount will be received. (As a convention in this project, I use the +ve sign for deduction and -ve sign for receiving swap)
+Swap date: usually on Wednesday, the broker will charge you 3 times, as 1 for Wednesday, and 2 for Saturday and Sunday.
