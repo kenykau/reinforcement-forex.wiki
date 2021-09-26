@@ -26,7 +26,7 @@ spread is already included in the close and open price no need to considerate an
 
 Furthermore, we also need to convert back the profit in quote currency into account currency if they are different. For example, if the trading pair is EURUSD and the account currency is AUD, then we also need the rate of AUDUSD when closing. Otherwise, conversion is no need.
 
-### Spread
+### spread
 We have most of the ingredients of the trading, and spread is not yet discussed. The spread is computed by: ASK price - BID price for each tick. ASK price is the price we used for opening a BUY (LONG) or closing the SELL (SHORT) trade, while the BID price is the price used for opening a SELL (SHORT)  or closing a BUY (LONG) trade. 
 
 This project provides a few ways to compute the spread encapsulated in the SpreadMode class
@@ -41,7 +41,7 @@ class SpreadMode(IntEnum):
 ```
 <sup>*</sup>For some CFD products, spreads are fixed according to the underlying asset e.g.: [pepperstone.com](https://pepperstone.com/en/trading/instruments/index-cfds/)
 
-## Slip page
+## slip page
 Whenever you are filled at a price different from the price requested, it’s called slippage. (from [babypipss.com](https://www.babypips.com/forexpedia/slippage))
 
 In this project, slip page mechanism is not yet implement, will add in further update.
